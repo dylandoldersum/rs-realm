@@ -50,14 +50,14 @@ param=20=https://auth.rs-realm.com/jagex/
 param=4=1
 param=14=0
 param=22=https://auth.rs-realm.com/jagex/
-param=12=465
+param=12=1
 param=21=0
 param=28=https://account.jagex.com/
 param=25=242
 param=16=false
 param=3=true
 param=2=https://payments.jagex.com/
-param=17=https://raw.githubusercontent.com/dylandoldersum/rs-realm/main/world_list.ws
+param=17=https://rs-realm.com/worlds/world_list.ws
 param=7=0
 param=11=https://auth.rs-realm.com/jagex/
 param=9=ElZAIrq5NpKN6D3mDdihco3oPeYN2KFy2DCquj7JMmECPmLrDP3Bnw
